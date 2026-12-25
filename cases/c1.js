@@ -15,19 +15,19 @@ CASES.bride = {
  "intro": [
   [
    "e_villa",
-   "Friday, the eighteenth of September. In La Marsa, a house full of light, sixty guests and one wrong shade of gold.|Vendredi dix-huit septembre. À La Marsa, une maison pleine de lumière, soixante invités et un doré qui n'est pas le bon.|الجمعة، الثامن عشر من سبتمبر. في المرسى، بيت مليء بالضوء، وستّون ضيفًا، ولون ذهبي غير مناسب."
+   "Friday, the eighteenth of September. In La Marsa, a house full of light, sixty guests and one wrong shade of gold.|Vendredi dix-huit septembre. À La Marsa, une maison pleine de lumière, soixante invités et un doré qui n'est pas le bon.|الجمعة، ثمنطاش سبتمبر. في المرسى، دار معبية بالضوّ، ستّين ضيف، ولون ذهبي موش هوّ."
   ],
   [
    "henna",
-   "Yasmine Karoui is getting married on Sunday. Her hands are still wet with henna.|Yasmine Karoui se marie dimanche. Ses mains sont encore humides de henné.|ياسمين القروي تتزوّج يوم الأحد. يداها ما زالتا رطبتين بالحنّاء."
+   "Yasmine Karoui is getting married on Sunday. Her hands are still wet with henna.|Yasmine Karoui se marie dimanche. Ses mains sont encore humides de henné.|ياسمين القروي باش تعرّس نهار الأحد. يدّيها مازالو مبلولين بالحنّة."
   ],
   [
    "selfie",
-   "At half past eleven, on the roof, she takes one last photo of herself.|À vingt-trois heures trente, sur le toit, elle prend une dernière photo d'elle-même.|على الحادية عشرة والنصف ليلًا، فوق السطح، تلتقط آخر صورة لنفسها."
+   "At half past eleven, on the roof, she takes one last photo of herself.|À vingt-trois heures trente, sur le toit, elle prend une dernière photo d'elle-même.|على الحداش ونصّ متاع الليل، فوق السطح، خذات آخر تصويرة لروحها."
   ],
   [
    "heels",
-   "In the morning, her mother finds her at the bottom of the stairs. She is wearing her wedding shoes.|Au matin, sa mère la trouve au pied de l'escalier. Elle porte ses chaussures de mariée.|في الصباح تجدها أمّها أسفل الدرج. كانت ترتدي حذاء الزفاف."
+   "In the morning, her mother finds her at the bottom of the stairs. She is wearing her wedding shoes.|Au matin, sa mère la trouve au pied de l'escalier. Elle porte ses chaussures de mariée.|الصباح، لقاتها أمّها لوطا من الدروج. كانت لابسة صبّاط العرس."
   ]
  ],
  "lockw": [
@@ -536,7 +536,7 @@ CASES.bride = {
        "s": 21,
        "bg": "street",
        "who": "rim",
-       "x": "Listen to me. In four weeks you'll be dancing and you won't remember one of these numbers. Let me carry this for you. Please. It's the only useful thing I've done this year.|Écoute-moi. Dans quatre semaines tu danseras et tu ne te souviendras d'aucun de ces chiffres. Laisse-moi porter ça pour toi. S'il te plaît. C'est la seule chose utile que j'ai faite cette année.|اسمعني. بعد أربع جمعات باش تشطح وما عادش تتفكّر حتى رقم من هاذوما. خلّيني نهزّ هاذا عليك. يعيّشك. هاذي الحاجة الوحيدة المفيدة اللي عملتها العام هذا."
+       "x": "Listen to me. In four weeks you'll be dancing and you won't remember one of these numbers. Let me carry this for you. Please. It's the only useful thing I've done this year.|Écoute-moi. Dans quatre semaines tu danseras et tu ne te souviendras d'aucun de ces chiffres. Laisse-moi porter ça pour toi. S'il te plaît. C'est la seule chose utile que j'ai faite cette année.|اسمعني. بعد أربع جمعات باش تشطح، وما عادش تتفكّر حتّى رقم من هاذوما. خلّيني نهزّ هاذا عليك. يعيّشك. هاذي الحاجة الوحيدة المفيدة اللي عملتها العام هاذا."
       }
      }
     ],
@@ -1085,7 +1085,7 @@ CASES.bride = {
        "s": 27,
        "bg": "room",
        "who": "leila",
-       "x": "I will say this once, and with respect. Fifty thousand dinars. You keep your dignity, my son keeps his future. You tell people you changed your mind. Nobody will hear about it from me. Think about it.|Je le dirai une seule fois, et avec respect. Cinquante mille dinars. Vous gardez votre dignité, mon fils garde son avenir. Vous dites que vous avez changé d'avis. Personne n'en saura rien par moi. Réfléchissez.|باش نقولها مرّة وحدة وبكلّ احترام. خمسين ألف دينار. إنت تحافظ على كرامتك، وولدي يحافظ على مستقبلو. قول للناس بدّلت رايي. حتى حدّ ما يسمع منّي. فكّر فيها."
+       "x": "I will say this once, and with respect. Fifty thousand dinars. You keep your dignity, my son keeps his future. You tell people you changed your mind. Nobody will hear about it from me. Think about it.|Je le dirai une seule fois, et avec respect. Cinquante mille dinars. Vous gardez votre dignité, mon fils garde son avenir. Vous dites que vous avez changé d'avis. Personne n'en saura rien par moi. Réfléchissez.|باش نقولها مرّة وحدة، وبكلّ احترام. خمسين ألف دينار. إنت تحافظ على كرامتك، وولدي يحافظ على مستقبلو. قول للناس بدّلت رايي. حتّى حدّ ما يسمع منّي. فكّر فيها."
       }
      }
     ],
@@ -1632,7 +1632,7 @@ CASES.bride = {
      "s": 23,
      "bg": "train",
      "who": "sof",
-     "x": "It's me. I'm on the last train back, it's empty, it's just me and a man asleep with a fish. I'm glad I saw you. You looked happy. You really did. That's all I wanted to know. Goodbye, Yasmine.|C'est moi. Je suis dans le dernier train, il est vide, il y a juste moi et un homme qui dort avec un poisson. Je suis content de t'avoir vue. Tu avais l'air heureuse. Vraiment. C'est tout ce que je voulais savoir. Adieu, Yasmine.|هاذا أنا. راني في آخر تران، فارغ، كان أنا وراجل راقد بالحوتة متاعو. فرحت كي ريتك. كان باين عليك فرحانة. بالحقّ. هاذاكا اللي حبّيت نعرفو. بالسلامة يا ياسمين."
+     "x": "It's me. I'm on the last train back, it's empty, it's just me and a man asleep with a fish. I'm glad I saw you. You looked happy. You really did. That's all I wanted to know. Goodbye, Yasmine.|C'est moi. Je suis dans le dernier train, il est vide, il y a juste moi et un homme qui dort avec un poisson. Je suis content de t'avoir vue. Tu avais l'air heureuse. Vraiment. C'est tout ce que je voulais savoir. Adieu, Yasmine.|هاذا آنا. راني في آخر تران، فارغ، كان آنا وراجل راقد بالحوتة متاعو. فرحت كي ريتك. كان باين عليك فرحانة. بالحقّ. هاذاكا اللي حبّيت نعرفو. بالسلامة يا ياسمين."
     }
    }
   ],
@@ -1649,7 +1649,7 @@ CASES.bride = {
      "s": 19,
      "bg": "room",
      "who": "f2",
-     "x": "Miss Karoui, this is Faiza from the hall. I'm calling because nobody answers me. We have had no payment since the booking. If I receive nothing before tomorrow noon I give Sunday to another family. I'm sorry.|Mademoiselle Karoui, ici Faïza, de la salle. J'appelle parce que personne ne me répond. Nous n'avons reçu aucun paiement depuis la réservation. Si je ne reçois rien avant demain midi, je donne dimanche à une autre famille. Je suis désolée.|آنسة القروي، معاك فائزة من القاعة. نكلّم فيك على خاطر حتى حدّ ما يجاوبني. ما وصلنا حتى خلاص من وقت الحجز. كان ما يوصلني شي قبل غدوة نصّ النهار نعطي الأحد لعائلة أخرى. سامحني."
+     "x": "Miss Karoui, this is Faiza from the hall. I'm calling because nobody answers me. We have had no payment since the booking. If I receive nothing before tomorrow noon I give Sunday to another family. I'm sorry.|Mademoiselle Karoui, ici Faïza, de la salle. J'appelle parce que personne ne me répond. Nous n'avons reçu aucun paiement depuis la réservation. Si je ne reçois rien avant demain midi, je donne dimanche à une autre famille. Je suis désolée.|آنسة القروي، معاك فايزة من القاعة. نكلّم فيك على خاطر حتّى حدّ ما يجاوبني. ما وصلنا حتّى خلاص من وقت الحجز. كان ما يوصلني شيّ قبل غدوة نصّ النهار، نعطي الأحد لعايلة أخرى. سامحني."
     }
    }
   ],
@@ -1903,7 +1903,7 @@ CASES.bride = {
     "s": 34,
     "bg": "roof",
     "who": "yasmine",
-    "x": "(She is practising.) \"Rim, sit down. I called Nizar.\" No. \"Rim, I know.\" ... God. \"Rim, I'm not angry.\" I am a bit angry. (A door opens. A speaker plays its little connection sound.) \"You came. Sit, I made tea.\" (End of recording, 23:41.)|(Elle répète.) « Rim, assieds-toi. J'ai appelé Nizar. » Non. « Rim, je sais. » ... Mon Dieu. « Rim, je ne suis pas fâchée. » Je suis un peu fâchée. (Une porte s'ouvre. Une enceinte joue son petit son de connexion.) « Tu es venue. Assieds-toi, j'ai fait du thé. » (Fin de l'enregistrement, 23:41.)|(تتدرّب.) «ريم، اقعد. كلّمت نزار.» لا. «ريم، نعرف.» ... يا ربّي. «ريم، موش متغشّشة.» متغشّشة شويّة. (باب يتحلّ. البافل يعمل صوت الربط.) «جيت. اقعد، عملت تاي.» (نهاية التسجيل، 23:41.)"
+    "x": "(She is practising.) \"Rim, sit down. I called Nizar.\" No. \"Rim, I know.\" ... God. \"Rim, I'm not angry.\" I am a bit angry. (A door opens. A speaker plays its little connection sound.) \"You came. Sit, I made tea.\" (End of recording, 23:41.)|(Elle répète.) « Rim, assieds-toi. J'ai appelé Nizar. » Non. « Rim, je sais. » ... Mon Dieu. « Rim, je ne suis pas fâchée. » Je suis un peu fâchée. (Une porte s'ouvre. Une enceinte joue son petit son de connexion.) « Tu es venue. Assieds-toi, j'ai fait du thé. » (Fin de l'enregistrement, 23:41.)|(تتدرّب.) «ريم، أقعد. كلّمت نزار.» لا. «ريم، نعرف.» ... يا ربّي. «ريم، مانيش متغشّة.» متغشّة شويّة. (باب يتحلّ. البافل يعمل صوت الربط.) «جيت. أقعد، عملت تاي.» (نهاية التسجيل، 23:41.)"
    }
   }
  ],
@@ -3012,7 +3012,7 @@ CASES.bride = {
   "I put her shoes back on. I tied the straps. I always did it for her, she could never do it alone.|Je lui ai remis ses chaussures. J'ai attaché les brides. Je le faisais toujours pour elle, elle n'y arrivait jamais toute seule.|رجّعتلها صبّاطها. ربطت السيور. ديما أنا نربطهملها، عمرها ما نجّمت تعملها وحدها."
  ],
  "end": [
-  "Rim Jaziri is charged on Sunday the twentieth, at the hour the wedding should have started.|Rim Jaziri est inculpée dimanche vingt, à l'heure où le mariage devait commencer.|وُجّهت التهمة إلى ريم الجزيري يوم الأحد العشرين، في الساعة التي كان يجب أن يبدأ فيها الزفاف.",
+  "Rim Jaziri is charged on Sunday the twentieth, at the hour the wedding should have started.|Rim Jaziri est inculpée dimanche vingt, à l'heure où le mariage devait commencer.|وجّهو التهمة لريم الجزيري نهار الأحد عشرين، في الساعة اللي كان لازم يبدا فيها العرس.",
   "selfie"
  ],
  "coda": "In Yasmine's spam folder there is one message nobody can explain. A hidden number, 19:12. It was telling the truth.|Dans les messages filtrés de Yasmine, il y en a un que personne ne peut expliquer. Un numéro masqué, 19:12. Il disait la vérité.|في رسائل ياسمين المجهولة رسالة لا يستطيع أحد تفسيرها. رقم مخفيّ، 19:12. كانت تقول الحقيقة."
