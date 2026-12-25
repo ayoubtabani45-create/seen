@@ -7,7 +7,7 @@ CASES.bride = {
  "fate": "killed",
  "now": "21:04",
  "today": "2026-09-19",
- "hi": ["21h04", "Good evening. I read the report at 20h30 and I did not like the shoes. Start with her phone.|Bonsoir. J'ai lu le rapport à 20h30 et je n'ai pas aimé l'histoire des chaussures. Commence par son téléphone.|مساء الخير. قرأت التقرير على 20h30 ولم تعجبني حكاية الحذاء. ابدأ بهاتفها."],
+ "hi": ["21h04", "Good evening. I read the report at 20h30 and I did not like the shoes. Start with her phone.|Bonsoir. J'ai lu le rapport à 20h30 et je n'ai pas aimé l'histoire des chaussures. Commence par son téléphone.|مساء الخير. قريت التقرير على 20h30 وما عجبتنيش حكاية الصبّاط. ابدا بتليفونها."],
   "code": "2009",
  "accent": "#a8324e",
  "soft": "#fbf4f2",
@@ -219,7 +219,7 @@ CASES.bride = {
      {
       "id": "aziz_loan",
       "pin": "Aziz: in May, Rim asked him for 2,000 dinars|Aziz : en mai, Rim lui a demandé 2000 dinars|عزيز: في ماي طلبت منه ريم 2000 دينار",
-      "tr": "OK. I want to tell you something but don't repeat it. In May she asked me for 2,000 dinars|Ok. Je veux te dire un truc mais ne le répète pas. En mai elle m'a demandé 2000 dinars|باهي. نحبّ نقلّك حاجة أما ما تقوليهاش. في ماي طلبت منّي 2000 دينار"
+      "tr": "OK. I want to tell you something but don't repeat it. In May she asked me for 2,000 dinars|Ok. Je veux te dire un truc mais ne le répète pas. En mai elle m'a demandé 2000 dinars|باهي. نحبّ نقلّك حاجة أما ما تقولهاش. في ماي طلبت منّي 2000 دينار"
      }
     ],
     [
@@ -1954,7 +1954,7 @@ CASES.bride = {
    "f": "Allo Docteur, phone repair|Allo Docteur, réparation de téléphones|ألو دكتور، تصليح هواتف",
    "s": "Your phone is ready|Votre téléphone est prêt|هاتفك جاهز",
    "d": "2026-07-08",
-   "b": "Hello Yasmine,\n\nScreen replaced, as new. We also cleaned the camera. Come any day except Friday afternoon.\n\nHédi, Allo Docteur, medina of Tunis|Bonjour Yasmine,\n\nÉcran remplacé, comme neuf. On a aussi nettoyé la caméra. Passez quand vous voulez sauf vendredi après-midi.\n\nHédi, Allo Docteur, médina de Tunis|مرحبًا ياسمين،\n\nبدّلنا الشاشة، كأنها جديدة. ونظّفنا الكاميرا أيضًا. تعالي في أيّ يوم ما عدا الجمعة بعد الظهر.\n\nالهادي، ألو دكتور، مدينة تونس"
+   "b": "Hello Yasmine,\n\nScreen replaced, as new. We also cleaned the camera. Come any day except Friday afternoon.\n\nHédi, Allo Docteur, medina of Tunis|Bonjour Yasmine,\n\nÉcran remplacé, comme neuf. On a aussi nettoyé la caméra. Passez quand vous voulez sauf vendredi après-midi.\n\nHédi, Allo Docteur, médina de Tunis|مرحبًا ياسمين،\n\nبدّلنا البلّور، تقول جديد. ونظّفنا الكاميرا زادة. إيجا وقت ما تحبّ، كان الجمعة العشيّة لا.\n\nالهادي، ألو دكتور، مدينة تونس"
   }
  ],
  "logs": [
@@ -2334,42 +2334,42 @@ CASES.bride = {
    "no": "I don't see what that has to do with me.|Je ne vois pas le rapport avec moi.|ما فهمتش شنوّا دخلي في هاذا.",
    "asks": [
     [
-     "When did you leave the henna night?|Quand avez-vous quitté la soirée du henné ?|متى غادرتِ ليلة الحنّاء؟",
+     "When did you leave the henna night?|Quand avez-vous quitté la soirée du henné ?|وقتاش روّحت ليلة الحنّة؟",
      "Around 22:30. I was in bed before eleven. You can check, I wrote to the girls.|Vers 22h30. J'étais au lit avant onze heures. Vous pouvez vérifier, j'ai écrit aux filles.|على جيهة 22:30. كنت في فرشي قبل الحداش. تنجّم تثبّت، كتبت للبنات.",
      "st_rim_left",
      "Rim says: \"I left around 22:30. I was in bed before eleven.\"|Rim dit : « Je suis partie vers 22h30. J'étais au lit avant onze heures. »|ريم تقول: «خرجت على جيهة 22:30. كنت في فرشي قبل الحداش.»",
      0
     ],
     [
-     "Who paid for the wedding?|Qui a payé le mariage ?|من دفع مصاريف الزفاف؟",
+     "Who paid for the wedding?|Qui a payé le mariage ?|شكون خلّص مصاريف العرس؟",
      "Me. I mean, with her money. Hall, food, flowers, band. Everything was settled weeks ago.|Moi. Enfin, avec son argent. Salle, repas, fleurs, musique. Tout est réglé depuis des semaines.|أنا. نقصد بفلوسها. القاعة والماكلة والورد والفرقة. كلّ شي خالص من جمعات.",
      "st_rim_money",
      "Rim says: \"Hall, food, flowers, band. Everything was settled weeks ago.\"|Rim dit : « Salle, repas, fleurs, musique. Tout est réglé depuis des semaines. »|ريم تقول: «القاعة والماكلة والورد والفرقة. كلّ شي خالص من جمعات.»",
      0
     ],
     [
-     "How did she seem that evening?|Comment était-elle ce soir-là ?|كيف كانت تلك الليلة؟",
+     "How did she seem that evening?|Comment était-elle ce soir-là ?|كيفاش كانت الليلة هاذيكا؟",
      "Happy. Tired. She hugged me at the gate and said tomorrow, coffee.|Heureuse. Fatiguée. Elle m'a serrée dans ses bras au portail et a dit : demain, café.|فرحانة. تاعبة. عنّقتني في الباب وقالتلي غدوة، قهوة.",
      0,
      0,
      0
     ],
     [
-     "How do you think she fell?|Comment est-elle tombée, à votre avis ?|كيف سقطت في رأيك؟",
+     "How do you think she fell?|Comment est-elle tombée, à votre avis ?|في رايك، كيفاش طاحت؟",
      "Those shoes. Twelve centimetres, and those stairs have no rail. She kept them on all night, I told her to take them off.|Ces chaussures. Douze centimètres, et cet escalier n'a pas de rampe. Elle les a gardées toute la soirée, je lui ai dit de les enlever.|الصبّاط هاذاكا. 12 صنتي، والدروج ما فيهاش درابزين. خلّاتو في ساقيها الليلة الكلّ، قلتلها نحّيه.",
      "st_rim_heels",
      "Rim says Yasmine kept her heels on all night|Rim dit que Yasmine a gardé ses talons toute la soirée|ريم تقول إن ياسمين أبقت حذاءها طوال الليلة",
      0
     ],
     [
-     "What did you delete from your chat with her?|Qu'avez-vous supprimé dans votre conversation ?|ماذا حذفتِ من محادثتكما؟",
+     "What did you delete from your chat with her?|Qu'avez-vous supprimé dans votre conversation ?|شنوّا فسخت من الميساجات اللي بيناتكم؟",
      "Nothing. She must have deleted it herself. She did that when she was upset.|Rien. C'est elle qui a dû supprimer. Elle faisait ça quand elle était contrariée.|حتى شي. لازم هيّ فسختهم. كانت تعمل هكّا كي تتقلّق.",
      0,
      0,
      "rim_gone1|rim_gone2"
     ],
     [
-     "Why did you go back to the roof?|Pourquoi êtes-vous revenue sur le toit ?|لماذا عدتِ إلى السطح؟",
+     "Why did you go back to the roof?|Pourquoi êtes-vous revenue sur le toit ?|علاش رجعت للسطح؟",
      "...My charger. I forgot my charger. I went up, I took it, five minutes. She was alive when I left. She was fine.|...Mon chargeur. J'avais oublié mon chargeur. Je suis montée, je l'ai pris, cinq minutes. Elle était vivante quand je suis partie. Elle allait bien.|...الشارجور متاعي. نسيت الشارجور. طلعت خذيتو، خمسة دقايق. كانت حيّة كي مشيت. كانت لاباس.",
      "st_rim_five",
      "Rim now says: \"I went back for my charger. Five minutes. She was alive when I left.\"|Rim dit maintenant : « Je suis revenue pour mon chargeur. Cinq minutes. Elle était vivante quand je suis partie. »|ريم تقول الآن: «رجعت على الشارجور. خمسة دقايق. كانت حيّة كي مشيت.»",
@@ -2464,35 +2464,35 @@ CASES.bride = {
    "no": "I don't know. I'm sorry. I don't know anything any more.|Je ne sais pas. Pardon. Je ne sais plus rien.|ما نعرفش. سامحني. ما عادش نعرف حتى شي.",
    "asks": [
     [
-     "Where were you on Friday night?|Où étiez-vous vendredi soir ?|أين كنتَ ليلة الجمعة؟",
+     "Where were you on Friday night?|Où étiez-vous vendredi soir ?|وين كنت ليلة الجمعة؟",
      "At home. I promised her. I was asleep by eleven.|À la maison. Je lui avais promis. Je dormais à onze heures.|في الدار. وعدتها. على الحداش كنت راقد.",
      "st_aziz_home",
      "Aziz says: \"I was at home. I was asleep by eleven.\"|Aziz dit : « J'étais à la maison. Je dormais à onze heures. »|عزيز يقول: «كنت في الدار. على الحداش كنت راقد.»",
      0
     ],
     [
-     "Did she have enemies?|Avait-elle des ennemis ?|هل كان لها أعداء؟",
+     "Did she have enemies?|Avait-elle des ennemis ?|كان عندها أعداء؟",
      "Yasmine? She apologised to furniture. No.|Yasmine ? Elle s'excusait auprès des meubles. Non.|ياسمين؟ كانت تعتذر للأثاث. لا.",
      0,
      0,
      0
     ],
     [
-     "What did she want to tell you about money?|Que voulait-elle vous dire sur l'argent ?|ماذا أرادت أن تخبرك عن المال؟",
+     "What did she want to tell you about money?|Que voulait-elle vous dire sur l'argent ?|شنوّا كانت باش تقولّك على الفلوس؟",
      "I don't know. She said she had to talk to someone first. I should have called her. I should have insisted.|Je ne sais pas. Elle devait d'abord parler à quelqu'un. J'aurais dû l'appeler. J'aurais dû insister.|ما نعرفش. قالت لازمها تحكي مع واحد لوّل. كان لازمني نكلّمها. كان لازمني نشدّ صحيح.",
      0,
      0,
      "aziz_flous"
     ],
     [
-     "What do you think of Rim?|Que pensez-vous de Rim ?|ما رأيك في ريم؟",
+     "What do you think of Rim?|Que pensez-vous de Rim ?|شنوّا رايك في ريم؟",
      "She would die for Yasmine. She's also broke, and she thinks nobody can see it.|Elle mourrait pour Yasmine. Elle est aussi fauchée, et elle croit que personne ne le voit.|تموت على ياسمين. زادة ما عندهاش فرنك، وفي بالها حتى حدّ ما فايق.",
      0,
      0,
      0
     ],
     [
-     "Did her last message seem normal to you?|Son dernier message vous a semblé normal ?|هل بدت لك رسالتها الأخيرة عادية؟",
+     "Did her last message seem normal to you?|Son dernier message vous a semblé normal ?|آخر ميساج منها، ظهرلك عادي؟",
      "It was in French. She never wrote to me in French, not once in four years. I laughed at her. That's the last thing I did, I laughed at her.|Il était en français. Elle ne m'a jamais écrit en français, pas une fois en quatre ans. Je me suis moqué d'elle. C'est la dernière chose que j'ai faite, je me suis moqué d'elle.|كانت بالفرنسية. عمرها ما كتبتلي بالفرنسية، حتى مرّة في أربعة سنين. ضحكت عليها. هاذيكا آخر حاجة عملتها، ضحكت عليها.",
      0,
      0,
@@ -2539,28 +2539,28 @@ CASES.bride = {
    "no": "I haven't been part of her life for three years. I can't help you with that.|Je ne fais plus partie de sa vie depuis trois ans. Je ne peux pas vous aider là-dessus.|ثلاثة سنين وأنا برّا من حياتها. ما نجّمش نعاونك في هاذا.",
    "asks": [
     [
-     "When did you last see Yasmine?|Quand avez-vous vu Yasmine pour la dernière fois ?|متى رأيتَ ياسمين آخر مرّة؟",
+     "When did you last see Yasmine?|Quand avez-vous vu Yasmine pour la dernière fois ?|وقتاش ريت ياسمين آخر مرّة؟",
      "Three years ago. I wasn't there on Friday. I never went near that house.|Il y a trois ans. Je n'étais pas là vendredi. Je ne me suis pas approché de cette maison.|من ثلاثة سنين. ما كنتش غادي نهار الجمعة. ما قرّبتش للدار هاذيكا جملة.",
      "st_sof_never",
      "Sofiène says: \"I never went near that house on Friday.\"|Sofiène dit : « Je ne me suis pas approché de cette maison vendredi. »|سفيان يقول: «ما قرّبتش للدار هاذيكا نهار الجمعة.»",
      0
     ],
     [
-     "Did you accept the wedding?|Aviez-vous accepté ce mariage ?|هل قبلتَ بهذا الزواج؟",
+     "Did you accept the wedding?|Aviez-vous accepté ce mariage ?|قبلت بالعرس هاذا؟",
      "I'm a maths teacher. I accept things that are proven.|Je suis prof de maths. J'accepte ce qui est démontré.|أنا أستاذ رياضيات. نقبل اللي يتبرهن.",
      0,
      0,
      0
     ],
     [
-     "What happened at the gate?|Que s'est-il passé au portail ?|ماذا حدث أمام الباب؟",
+     "What happened at the gate?|Que s'est-il passé au portail ?|شنوّا صار قدّام الباب؟",
      "I gave her the letters. She laughed at the box, it was a shoe box. I left before eleven, I took the last train.|Je lui ai rendu les lettres. Elle a ri de la boîte, une boîte à chaussures. Je suis parti avant onze heures, j'ai pris le dernier train.|رجّعتلها الجوابات. ضحكت على الكرذونة، كرذونة صبّاط. مشيت قبل الحداش، ركبت في آخر تران.",
      "st_sof_left",
      "Sofiène says he left before 23:00 and took the last train|Sofiène dit être parti avant 23h et avoir pris le dernier train|سفيان يقول إنه غادر قبل 23:00 وركب آخر قطار",
      "k_sof"
     ],
     [
-     "Did she say anything strange?|A-t-elle dit quelque chose d'étrange ?|هل قالت شيئًا غريبًا؟",
+     "Did she say anything strange?|A-t-elle dit quelque chose d'étrange ?|قالت حاجة غريبة؟",
      "She was waiting for somebody. She'd already put two glasses on a tray. I thought one was for me. It wasn't.|Elle attendait quelqu'un. Elle avait déjà mis deux verres sur un plateau. J'ai cru qu'il y en avait un pour moi. Non.|كانت تستنّى في واحد. كانت حاطّة زوز كيسان في سفرة. في بالي واحد ليّ. لا.",
      0,
      0,
@@ -2607,35 +2607,35 @@ CASES.bride = {
    "no": "I don't look at other people's telephones.|Je ne regarde pas les téléphones des autres.|أنا ما نطلّش في تليفونات الناس.",
    "asks": [
     [
-     "How did you get on with Yasmine?|Comment vous entendiez-vous avec Yasmine ?|كيف كانت علاقتك بياسمين؟",
+     "How did you get on with Yasmine?|Comment vous entendiez-vous avec Yasmine ?|كيفاش كانت علاقتك بياسمين؟",
      "I adored her. Like a daughter.|Je l'adorais. Comme ma fille.|كنت نموت عليها. كي بنتي.",
      "st_leila",
      "Leila says: \"I adored her. Like a daughter.\"|Leila dit : « Je l'adorais. Comme ma fille. »|ليلى تقول: «كنت نموت عليها. كي بنتي.»",
      0
     ],
     [
-     "When did you leave the party?|Quand avez-vous quitté la fête ?|متى غادرتِ السهرة؟",
+     "When did you leave the party?|Quand avez-vous quitté la fête ?|وقتاش روّحت من السهرة؟",
      "At ten. My driver was waiting. I don't stay where the chairs are not the same colour.|À dix heures. Mon chauffeur attendait. Je ne reste pas là où les chaises ne sont pas de la même couleur.|على العشرة. الشيفور كان يستنّى. ما نقعدش في بلاصة الكراسي فيها موش نفس اللون.",
      0,
      0,
      0
     ],
     [
-     "What did you do after that?|Qu'avez-vous fait ensuite ?|ماذا فعلتِ بعد ذلك؟",
+     "What did you do after that?|Qu'avez-vous fait ensuite ?|شنوّا عملت من بعد؟",
      "I called her mother, late. For a long time. She will tell you, with details.|J'ai appelé sa mère, tard. Longtemps. Elle vous le dira, avec les détails.|كلّمت أمّها، ماخّر. برشا وقت. هيّ تحكيلك، بالتفاصيل.",
      0,
      0,
      0
     ],
     [
-     "Why did you offer her money?|Pourquoi lui avoir proposé de l'argent ?|لماذا عرضتِ عليها المال؟",
+     "Why did you offer her money?|Pourquoi lui avoir proposé de l'argent ?|علاش عرضت عليها الفلوس؟",
      "Because I wanted a daughter-in-law who would be impressed by it. She wasn't. On Friday I told her she looked well. I had started to change my mind.|Parce que je voulais une belle-fille que ça impressionnerait. Pas elle. Vendredi je lui ai dit qu'elle était bien. Je commençais à changer d'avis.|على خاطر حبّيت كنّة الفلوس تعجبها. هيّ لا. نهار الجمعة قلتلها كنت باهية. بديت نبدّل في رايي.",
      0,
      0,
      "k_leila"
     ],
     [
-     "What do you know about Rim?|Que savez-vous de Rim ?|ماذا تعرفين عن ريم؟",
+     "What do you know about Rim?|Que savez-vous de Rim ?|شنوّا تعرف على ريم؟",
      "She came to me in May to borrow money. From me. You have to be drowning to ask me. I said no.|Elle est venue m'emprunter de l'argent en mai. À moi. Il faut se noyer pour me demander. J'ai dit non.|جات تتسلّف منّي في ماي. منّي أنا. لازمك تكون غارق باش تطلب منّي. قلتلها لا.",
      "st_leila_rim",
      "Leila says Rim tried to borrow money from her in May|Leila dit que Rim a voulu lui emprunter de l'argent en mai|ليلى تقول إن ريم حاولت الاقتراض منها في ماي",
@@ -2816,75 +2816,75 @@ CASES.bride = {
  "hints": [
   [
    "unlock",
-   "The widget on her lock screen says one day. Today is Saturday 19. You can count, I believe in you.|Le widget de son écran dit un jour. Aujourd'hui c'est samedi 19. Tu sais compter, je crois en toi.|على شاشة هاتفها مكتوب: يوم واحد. اليوم السبت 19. أنت تعرف الحساب، أنا أثق بك."
+   "The widget on her lock screen says one day. Today is Saturday 19. You can count, I believe in you.|Le widget de son écran dit un jour. Aujourd'hui c'est samedi 19. Tu sais compter, je crois en toi.|في إكران تليفونها مكتوب: يوم واحد. اليوم السبت 19. تعرف تحسب، نثيق فيك."
   ],
   [
    "talk",
-   "Read the report, then talk to people. Four names are waiting in Suspects. Ask everything first, show things later.|Lis le rapport, puis parle aux gens. Quatre noms t'attendent dans Suspects. Demande tout d'abord, montre après.|اقرأ التقرير ثم تكلّم مع الناس. أربعة أسماء تنتظرك في المشتبه بهم. اسأل عن كلّ شيء أوّلًا، وأظهر الأدلّة لاحقًا."
+   "Read the report, then talk to people. Four names are waiting in Suspects. Ask everything first, show things later.|Lis le rapport, puis parle aux gens. Quatre noms t'attendent dans Suspects. Demande tout d'abord, montre après.|اقرا التقرير، ومن بعد احكي مع الناس. أربعة أسامي يستنّاو فيك في المشتبه بهم. اسأل على كلّ شي لوّل، وورّي الأدلّة من بعد."
   ],
   [
    "pin",
-   "When something feels important, tap it and pin it. A lie needs two pins to break.|Quand une chose te semble importante, touche-la et épingle-la. Il faut deux preuves pour casser un mensonge.|عندما يبدو لك شيء مهمًّا، المسه وثبّته. الكذبة تحتاج دليلين لتنكسر."
+   "When something feels important, tap it and pin it. A lie needs two pins to break.|Quand une chose te semble importante, touche-la et épingle-la. Il faut deux preuves pour casser un mensonge.|كي تحسّ حاجة مهمّة، انزل عليها وثبّتها. الكذبة يلزمها زوز أدلّة باش تتكسّر."
   ],
   [
    "log:door",
-   "The front door has a camera. Her father told her the code without telling her the code. The house number is on the invitation.|La porte d'entrée a une caméra. Son père lui a donné le code sans lui donner le code. Le numéro de la maison est sur l'invitation.|للباب الأمامي كاميرا. أعطاها أبوها الرمز دون أن يعطيها الرمز. رقم المنزل على بطاقة الدعوة."
+   "The front door has a camera. Her father told her the code without telling her the code. The house number is on the invitation.|La porte d'entrée a une caméra. Son père lui a donné le code sans lui donner le code. Le numéro de la maison est sur l'invitation.|الباب القدّاني فيه كاميرا. بوها عطاها الكود من غير ما يقولهولها. نومرو الدار مكتوب في بطاقة العرس."
   ],
   [
    "k_sof",
-   "Sofiène says he was never there. The camera at 22h50 disagrees.|Sofiène dit qu'il n'était pas là. La caméra de 22h50 n'est pas d'accord.|سفيان يقول إنه لم يكن هناك. كاميرا 22h50 لا توافقه."
+   "Sofiène says he was never there. The camera at 22h50 disagrees.|Sofiène dit qu'il n'était pas là. La caméra de 22h50 n'est pas d'accord.|سفيان يقول ما كانش غادي جملة. كاميرا 22h50 ما تتّفقش معاه."
   ],
   [
    "k_alive",
-   "Before you hang the ex, look at her last photos. Compare the hour he leaves with the hour she smiles.|Avant de condamner l'ex, regarde ses dernières photos. Compare l'heure où il part et l'heure où elle sourit.|قبل أن تدين الحبيب السابق، انظر إلى صورها الأخيرة. قارن ساعة رحيله بساعة ابتسامتها."
+   "Before you hang the ex, look at her last photos. Compare the hour he leaves with the hour she smiles.|Avant de condamner l'ex, regarde ses dernières photos. Compare l'heure où il part et l'heure où elle sourit.|قبل ما تلصّقها في صاحبها القديم، شوف آخر تصاورها. قارن الساعة اللي مشى فيها والساعة اللي تبسّمت فيها."
   ],
   [
    "k_aziz",
-   "Aziz has a cousin who cannot keep a secret. Lucky for us.|Aziz a un cousin incapable de garder un secret. Tant mieux pour nous.|لعزيز ابن عمّ لا يكتم سرًّا. من حسن حظّنا."
+   "Aziz has a cousin who cannot keep a secret. Lucky for us.|Aziz a un cousin incapable de garder un secret. Tant mieux pour nous.|عزيز عندو ولد عمّ ما يشدّش سرّ. من زهرنا."
   ],
   [
    "k_leila",
-   "Leila adored her like a daughter. Listen to the voice note of 10 September, then have a coffee.|Leila l'adorait comme sa fille. Écoute le vocal du 10 septembre, puis bois un café.|ليلى كانت تحبّها كابنتها. استمع إلى رسالة 10 سبتمبر ثم اشرب قهوة."
+   "Leila adored her like a daughter. Listen to the voice note of 10 September, then have a coffee.|Leila l'adorait comme sa fille. Écoute le vocal du 10 septembre, puis bois un café.|ليلى كانت تحبّها كي بنتها. اسمع الميساج الصوتي متاع 10 سبتمبر، ومن بعد اشرب قهوة."
   ],
   [
    "log:bank",
-   "The bank PIN is a birthday. Not a human one. Her notes are proud of that idea.|Le code de la banque est un anniversaire. Pas celui d'un humain. Ses notes sont fières de cette idée.|رمز البنك عيد ميلاد. ليس عيد ميلاد إنسان. ملاحظاتها فخورة بهذه الفكرة."
+   "The bank PIN is a birthday. Not a human one. Her notes are proud of that idea.|Le code de la banque est un anniversaire. Pas celui d'un humain. Ses notes sont fières de cette idée.|كود البنكة عيد ميلاد. موش متاع عبد. هي مكتّبة الفكرة في النوتات وفرحانة بيها."
   ],
   [
    "k_money",
-   "Rim says everybody was paid. Everybody disagrees. Put her words next to theirs.|Rim dit que tout le monde est payé. Tout le monde dit le contraire. Mets ses mots à côté des leurs.|ريم تقول إن الجميع قبض ماله. الجميع يقول العكس. ضع كلامها بجانب كلامهم."
+   "Rim says everybody was paid. Everybody disagrees. Put her words next to theirs.|Rim dit que tout le monde est payé. Tout le monde dit le contraire. Mets ses mots à côté des leurs.|ريم تقول الناس الكلّ خالصة. الناس الكلّ تقول لا. حطّ كلامها بحذا كلامهم."
   ],
   [
    "k_heels",
-   "Read the report again, slowly, down to the shoes. Then look at 23h26.|Relis le rapport, lentement, jusqu'aux chaussures. Puis regarde 23h26.|أعد قراءة التقرير ببطء، حتى الحذاء. ثم انظر إلى 23h26."
+   "Read the report again, slowly, down to the shoes. Then look at 23h26.|Relis le rapport, lentement, jusqu'aux chaussures. Puis regarde 23h26.|عاود اقرا التقرير، بالشويّة، حتى للصبّاط. ومن بعد شوف 23h26."
   ],
   [
    "k_fake",
-   "Read how she says goodnight to Aziz on the other nights. Then read 00h20.|Lis comment elle dit bonne nuit à Aziz les autres soirs. Puis lis 00h20.|اقرأ كيف تقول لعزيز تصبح على خير في الليالي الأخرى. ثم اقرأ 00h20."
+   "Read how she says goodnight to Aziz on the other nights. Then read 00h20.|Lis comment elle dit bonne nuit à Aziz les autres soirs. Puis lis 00h20.|شوف كيفاش تقول تصبح على خير لعزيز في الليالي الأخرين. ومن بعد اقرا 00h20."
   ],
   [
    "k_roof",
-   "Machines have better memories than friends. The speaker on the roof remembers 23h41.|Les machines ont meilleure mémoire que les amis. L'enceinte du toit se souvient de 23h41.|ذاكرة الآلات أقوى من ذاكرة الأصدقاء. مكبّر الصوت على السطح يتذكّر 23h41."
+   "Machines have better memories than friends. The speaker on the roof remembers 23h41.|Les machines ont meilleure mémoire que les amis. L'enceinte du toit se souvient de 23h41.|الماكينات تتفكّر خير من الصحاب. البافل اللي على السطح يتفكّر 23h41."
   ],
   [
    "k_code",
-   "Settings keeps a list of every unlock. One of them is not her face. Then ask yourself who had the code.|Les réglages gardent la liste des déverrouillages. L'un d'eux n'est pas son visage. Puis demande-toi qui avait le code.|الإعدادات تحفظ كلّ مرّة فُتح فيها الهاتف. مرّة منها لم تكن بوجهها. ثم اسأل نفسك من كان يعرف الرمز."
+   "Settings keeps a list of every unlock. One of them is not her face. Then ask yourself who had the code.|Les réglages gardent la liste des déverrouillages. L'un d'eux n'est pas son visage. Puis demande-toi qui avait le code.|الإعدادات تقيّد كلّ مرّة يتحلّ فيها التليفون. مرّة منهم ما كانتش بوجهها. ومن بعد اسأل روحك شكون عندو الكود."
   ],
   [
    "q:st_rim_five",
-   "Now that you know she came back, ask her why. Do not show her anything. Just ask.|Maintenant que tu sais qu'elle est revenue, demande-lui pourquoi. Ne lui montre rien. Demande.|الآن وقد عرفت أنها عادت، اسألها لماذا. لا تُظهر لها شيئًا. اسأل فقط."
+   "Now that you know she came back, ask her why. Do not show her anything. Just ask.|Maintenant que tu sais qu'elle est revenue, demande-lui pourquoi. Ne lui montre rien. Demande.|توّا كي عرفت اللي هي رجعت، اسألها علاش. ما تورّيها شي. اسأل برك."
   ],
   [
    "k_five",
-   "Five minutes, she says. Yasmine stops walking at 23h52. Look who was still connected.|Cinq minutes, dit-elle. Yasmine cesse de marcher à 23h52. Regarde qui était encore connecté.|خمس دقائق، تقول. توقّفت ياسمين عن المشي على 23h52. انظر من كان ما زال متّصلًا."
+   "Five minutes, she says. Yasmine stops walking at 23h52. Look who was still connected.|Cinq minutes, dit-elle. Yasmine cesse de marcher à 23h52. Regarde qui était encore connecté.|خمسة دقايق، تقول هي. ياسمين وقفت على المشي في 23h52. شوف شكون كان مازال مربوط بالبافل."
   ],
   [
    "ghost",
-   "You have one ghost message. A guilty person is afraid of what the dead already told somebody. Choose well.|Tu as un message fantôme. Un coupable a peur de ce que le mort a déjà dit à quelqu'un. Choisis bien.|لديك رسالة شبح واحدة. المذنب يخاف ممّا قاله الميّت لغيره. أحسن الاختيار."
+   "You have one ghost message. A guilty person is afraid of what the dead already told somebody. Choose well.|Tu as un message fantôme. Un coupable a peur de ce que le mort a déjà dit à quelqu'un. Choisis bien.|عندك ميساج شبح واحد. المذنب يخاف من اللي قالو الميّت لغيرو. اختار بالباهي."
   ],
   [
    "end",
-   "You have everything. I would sign it. Write the sentence.|Tu as tout. Moi, je signerais. Écris la phrase.|لديك كلّ شيء. لو كنت مكانك لوقّعت. اكتب الجملة."
+   "You have everything. I would sign it. Write the sentence.|Tu as tout. Moi, je signerais. Écris la phrase.|عندك كلّ شي. أنا نصحّح عليها. اكتب الجملة."
   ]
  ],
  "ghost": {
